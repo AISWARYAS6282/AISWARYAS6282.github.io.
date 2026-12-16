@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aiswarya S — Cybersecurity for resilient digital infrastructure</title>
+<meta name="claude:search" content="A one-page personal portfolio of a cybersecurity student showing projects, research and how the work connects to the UN Sustainable Development Goals. Visitors scroll through a detection pipeline graphic, SDG mapping, project cards and links to code. Ruled, editorial layout in stone, black and brick red, like a proof-of-work page for a scholarship or summit application.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#e7e4df,#171513);--ink:light-dark(#141210,#ece8e2);--soft:light-dark(#57524c,#a8a29a);--acc:#c8371e;--panel:light-dark(#ffffff,#211e1b);--rule:light-dark(#141210,#4a4540)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:700;line-height:1.08;margin:0}
+h2{font-size:clamp(28px,4vw,40px);margin-bottom:18px}
+a{color:inherit;text-decoration-color:var(--acc);text-underline-offset:3px}
+a:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.w{max-width:1240px;margin:0 auto;padding:0 20px}
+section{padding:64px 0;border-top:2px solid var(--rule)}
+p{max-width:68ch}
+.muted{color:var(--soft)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{display:flex;gap:20px;flex-wrap:wrap;padding:16px 0;font-weight:500;font-size:15px}
+nav b{margin-right:auto}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:40px;padding:40px 0 64px;align-items:center}
+.hero h1{font-size:clamp(36px,5.4vw,56px)}
+.hero .lead{font-size:20px;margin:20px 0}
+.facts{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:15px;color:var(--soft)}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:700}
+.btn.o{background:transparent;color:var(--ink);border:2px solid var(--ink)}
+.pipe{background:var(--panel);border:2px solid var(--rule);padding:24px}
+.pipe h3{font-size:15px;color:var(--soft);font-weight:500;margin-bottom:14px}
+.flow{display:grid;gap:10px}
+.st{display:grid;grid-template-columns:110px minmax(0,1fr);gap:14px;align-items:center;padding:14px;border:1px solid var(--rule)}
+.st b{font-size:14px}
+.st span{font-size:15px}
+.st.hit{background:var(--acc);color:#fff;border-color:var(--acc)}
+.arrow{text-align:center;color:var(--acc);font-weight:700;line-height:1}
+@media(max-width:820px){.hero{grid-template-columns:1fr}}
+@media(max-width:460px){.st{grid-template-columns:1fr;gap:4px}}
+</style>
+<div class="w">
+<nav aria-label="Sections"><b>Aiswarya S</b><a href="#why">Why it matters</a><a href="#work">Projects</a><a href="#research">Research</a><a href="#contact">Links</a></nav>
+<header class="hero">
+<div>
+<h1>Keeping the digital services people depend on online and safe</h1>
+<p class="lead">I am a cybersecurity student who builds systems that detect and stop attacks on online services, so that hospitals, schools and public offices can keep working when they are under attack.</p>
+<div class="facts"><span>Integrated M.Tech, Cybersecurity, VIT Bhopal</span><span>Kerala, India</span><span>Focus: network defence and ML-based detection</span></div>
+<div class="btns"><a class="btn" href="https://github.com/AISWARYAS6282">GitHub portfolio</a><a class="btn o" href="https://www.linkedin.com/in/aiswarya-sivaprakasan-1bba8630b">LinkedIn</a></div>
+</div>
+<figure class="pipe" style="margin:0">
+<h3>How my DDoS Defense System decides in real time</h3>
+<div class="flow">
+<div class="st"><b>Incoming traffic</b><span>Packets watched in 60-second and 5-minute windows</span></div>
+<div class="arrow" aria-hidden="true">↓</div>
+<div class="st"><b>Layer 1 · Rules</b><span>Flags SYN, UDP, HTTP, ICMP floods and DNS amplification</span></div>
+<div class="arrow" aria-hidden="true">↓</div>
+<div class="st"><b>Layer 2 · Anomaly</b><span>Isolation Forest catches new patterns the rules miss</span></div>
+<div class="arrow" aria-hidden="true">↓</div>
+<div class="st"><b>Layer 3 · XGBoost</b><span>Classifier trained on ~500K flows of the CICIDS2017 dataset</span></div>
+<div class="arrow" aria-hidden="true">↓</div>
+<div class="st hit"><b>Automated response</b><span>An IP with 3+ alerts in 5 minutes is blocked by a sandboxed agent</span></div>
+</div>
+</figure>
+</header>
+</div>
+
+<style>
+.sdg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border:2px solid var(--rule);background:var(--panel)}
+.sdg div{padding:22px;border-right:1px solid var(--rule)}
+.sdg div:last-child{border-right:0}
+.sdg .n{font-size:44px;font-weight:700;color:var(--acc);line-height:1}
+.sdg h3{font-size:20px;margin:8px 0}
+.sdg p{font-size:15px;margin:0}
+@media(max-width:820px){.sdg{grid-template-columns:1fr}.sdg div{border-right:0;border-bottom:1px solid var(--rule)}.sdg div:last-child{border-bottom:0}}
+</style>
+<section id="why"><div class="w">
+<h2>Cybersecurity is part of sustainable development</h2>
+<p>Health records, digital payments, online classes and government services now run on networks. When one is knocked offline, the people who lose most are those with no other option. My work aims at three of the UN Sustainable Development Goals.</p>
+<div class="sdg" style="margin-top:28px">
+<div><div class="n">9</div><h3>Resilient infrastructure</h3><p>Target 9.1 calls for reliable, resilient infrastructure. Automated DDoS detection keeps digital infrastructure available under attack.</p></div>
+<div><div class="n">16</div><h3>Strong institutions</h3><p>Targets 16.6 and 16.10 call for effective institutions and public access to information. Secure, available public services build trust.</p></div>
+<div><div class="n">4</div><h3>Quality education</h3><p>I publish my work as open source with setup guides and learning notes, so other students can learn defensive security for free.</p></div>
+</div>
+</div></section>
+
+<style>
+.proj{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.card{background:var(--panel);border:2px solid var(--rule);padding:24px;display:flex;flex-direction:column;gap:10px}
+.card.big{grid-column:1/-1}
+.card h3{font-size:24px}
+.card p{margin:0;font-size:16px}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tags span{font-size:13px;border:1px solid var(--rule);padding:2px 8px}
+.card a.go{font-weight:700;margin-top:auto}
+.kpi{display:flex;flex-wrap:wrap;gap:12px 36px;margin:6px 0}
+.kpi div b{display:block;font-size:30px;color:var(--acc);line-height:1.1}
+.kpi div{font-size:14px;color:var(--soft)}
+@media(max-width:720px){.proj{grid-template-columns:1fr}}
+</style>
+<section id="work"><div class="w">
+<h2>Projects</h2>
+<div class="proj">
+<article class="card big">
+<h3>DDoS Defense System</h3>
+<p>A full-stack platform that detects distributed denial-of-service attacks in real time and responds on its own. Three Docker services run on isolated networks. The main app never blocks IPs itself. It hands that job to a sandboxed agent, following the principle of least privilege.</p>
+<div class="kpi"><div><b>3</b>detection layers</div><div><b>5</b>attack types covered</div><div><b>~500K</b>training flows</div><div><b>3</b>isolated services</div></div>
+<p class="muted">Also built: live WebSocket alert dashboard, admin and operator roles, exportable audit log, Argon2 and JWT authentication, API rate limiting, HTTPS through nginx, and CI tests on every push.</p>
+<div class="tags"><span>Python</span><span>Flask</span><span>XGBoost</span><span>scikit-learn</span><span>PostgreSQL</span><span>Docker</span><span>GitHub Actions</span></div>
+<a class="go" href="https://github.com/AISWARYAS6282/ddos-defense-system">View code and documentation →</a>
+</article>
+<article class="card">
+<h3>Vulnerability assessment</h3>
+<p>A full assessment of an intentionally vulnerable lab machine using Nmap and OWASP ZAP, following OWASP Testing Guide v4.2 and NIST SP 800-115. It found 23 issues (1 high, 6 medium, 9 low, 7 informational) and comes with a professional PDF report and fixes.</p>
+<div class="tags"><span>Nmap</span><span>OWASP ZAP</span><span>Kali Linux</span></div>
+<a class="go" href="https://github.com/AISWARYAS6282/vulnerability-assessment">View report →</a>
+</article>
+<article class="card">
+<h3>Linux audit toolkit</h3>
+<p>Five Bash scripts that inspect a Linux system: identity report, open-source package and license check, disk and permission audit, and a log keyword analyser.</p>
+<div class="tags"><span>Bash</span><span>Linux</span><span>FOSS</span></div>
+<a class="go" href="https://github.com/AISWARYAS6282/bash-audit-toolkit">View scripts →</a>
+</article>
+<article class="card">
+<h3>Information gathering tool</h3>
+<p>A command-line reconnaissance tool that resolves a domain's IP addresses and looks up their geolocation.</p>
+<div class="tags"><span>Python</span><span>OSINT</span></div>
+<a class="go" href="https://github.com/AISWARYAS6282/Information-Gathering-tool">View code →</a>
+</article>
+<article class="card">
+<h3>Problem solving</h3>
+<p>LeetCode solutions sorted by topic, each with time and space complexity notes, plus Python mini-projects from training.</p>
+<div class="tags"><span>Python</span><span>Algorithms</span></div>
+<a class="go" href="https://github.com/AISWARYAS6282/Leetcode-Problems">View solutions →</a>
+</article>
+</div>
+</div></section>
+
+<style>
+.res{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:32px;align-items:start}
+.res .label{font-size:15px;color:var(--soft)}
+.res h3{font-size:26px;margin-bottom:12px}
+@media(max-width:720px){.res{grid-template-columns:1fr;gap:8px}}
+</style>
+<section id="research"><div class="w">
+<h2>Research</h2>
+<div class="res">
+<div class="label">Research paper · author</div>
+<div><h3>Real-time DDoS detection and automated mitigation</h3>
+<p>The paper studies how rule-based detection, unsupervised anomaly detection and supervised classification can be combined so that attacks are caught quickly and blocked without waiting for a human. The DDoS Defense System above is its working implementation.</p></div>
+</div>
+</div></section>
+
+<style>
+footer{background:var(--ink);color:var(--bg);padding:56px 0}
+footer h2{color:var(--bg)}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:12px;font-size:18px}
+footer a{color:var(--bg)}
+</style>
+<footer id="contact"><div class="w">
+<h2>Links</h2>
+<ul>
+<li>GitHub: <a href="https://github.com/AISWARYAS6282">github.com/AISWARYAS6282</a></li>
+<li>LinkedIn: <a href="https://www.linkedin.com/in/aiswarya-sivaprakasan-1bba8630b">linkedin.com/in/aiswarya-sivaprakasan-1bba8630b</a></li>
+</ul>
+</div></footer>
+
+</body>
+</html>
